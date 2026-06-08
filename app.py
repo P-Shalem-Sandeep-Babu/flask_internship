@@ -27,7 +27,7 @@ def login():
             writer.writerow([username, email, password, timestamp])
         
         return redirect('/success')
-    return render_template('login.html')
+    return render_template('index.html')
 
 @app.route('/success')
 def success():
